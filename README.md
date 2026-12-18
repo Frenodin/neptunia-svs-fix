@@ -18,9 +18,15 @@ Fly over a dungeon with your party in HDD form, switch to an orbit camera to ins
 | Camera & controller | Inspect your character with a distance- and height-adjustable orbit camera. Choose Xbox, DualShock or DualSense button prompts, swap controller bindings and set a field transformation shortcut. |
 | Frame pacing & diagnostics | The configuration file includes frame-rate and VSync controls. F9 starts or stops a frame-time capture for comparing the same route with different settings. |
 
+### Using Planeptune Studio?
+
+This is the SVS Fix for **Neptunia: Sisters VS Sisters** by **Frenodin**. [Download Setup 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.1/SVS-Fix-1.0.1-Setup-x64.exe). It includes BepInEx Unity IL2CPP. The in-game plug-in still reports 1.0.0.
+
+If Setup 1.0.0 reported an incomplete loader, close the game and run Setup 1.0.1. It can restore missing files when the remaining loader components match. If it reports a conflict, keep a backup and use the original loader's installer to repair or remove it. Do not delete the whole BepInEx folder. Return to Studio Setup and click **Check again**.
+
 ### Install and try your first flight
 
-1. Close the game and run **SVS-Fix-1.0.0-Setup-x64.exe** from the release. Select the folder containing `neptunia-sisters-vs-sisters.exe`. The installer includes the loader for a clean game. It offers **Update** for an existing standalone installation.
+1. Close the game and run **SVS-Fix-1.0.1-Setup-x64.exe** from the release. Select the folder containing `neptunia-sisters-vs-sisters.exe`. The installer includes the loader for a clean game. For an existing standalone installation, click **Repair / update**.
 2. Launch the game normally. The first launch on a clean installation can take longer while BepInEx prepares its libraries. Load a field map, press **F11**, open **Field HDD** and select HDD for the leader. Select HDD for the companions you want to fly with.
 3. Close the menu. Use **Page Up** to climb, **Left Ctrl** or **Page Down** to descend, and hold **Shift** or **L3** while moving to boost. Hold descend to land. The **Flight** page shows the current controller bindings.
 
@@ -48,9 +54,15 @@ SVS Fix добавляет в **Neptunia: Sisters VS Sisters** полёт отр
 | Камера и геймпад | Обзорная камера позволяет менять расстояние и высоту точки обзора. Доступны значки Xbox, DualShock и DualSense, обмен назначениями кнопок и своя комбинация для смены формы на карте. |
 | Частота кадров и диагностика | В конфигурации доступны лимит кадров/с и VSync. Клавиша F9 начинает и завершает запись времени кадра для сравнения двух проходов по одному маршруту. |
 
+### Для пользователей Planeptune Studio
+
+Это SVS Fix от **Frenodin** для **Neptunia: Sisters VS Sisters**. [Скачать установщик 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.1/SVS-Fix-1.0.1-Setup-x64.exe). BepInEx Unity IL2CPP уже в комплекте. Версия игрового плагина остаётся 1.0.0.
+
+Если раньше появлялась ошибка неполного загрузчика, закройте игру и запустите установщик 1.0.1. Он восстановит недостающие файлы при совпадении остальных компонентов. При конфликте сохраните копию модов и восстановите или удалите сторонний загрузчик его установщиком. Не удаляйте папку BepInEx целиком. В установщике Studio нажмите **Проверить**.
+
 ### Установка и первый полёт
 
-1. Закройте игру и запустите **SVS-Fix-1.0.0-Setup-x64.exe** со страницы релиза. Выберите папку с `neptunia-sisters-vs-sisters.exe`. Для чистой игры загрузчик входит в комплект. Если SVS Fix уже установлен отдельным установщиком, появится кнопка **Обновить**.
+1. Закройте игру и запустите **SVS-Fix-1.0.1-Setup-x64.exe** со страницы релиза. Выберите папку с `neptunia-sisters-vs-sisters.exe`. Для чистой игры загрузчик входит в комплект. Если SVS Fix уже установлен отдельным установщиком, появится кнопка **Восстановить**.
 2. Запустите игру. На чистой копии первый запуск может занять больше времени из-за подготовки библиотек BepInEx. Загрузите локацию, откройте **F11 → HDD вне боя** и выберите HDD для лидера и спутниц, которые должны лететь вместе с ним.
 3. Закройте меню. **Page Up** поднимает отряд, **левый Ctrl** или **Page Down** снижают его. Для ускорения удерживайте **Shift** или **L3** во время движения. Для посадки удерживайте снижение до земли. Текущие кнопки геймпада показаны в разделе **Полёт**.
 
