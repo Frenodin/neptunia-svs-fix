@@ -2,11 +2,13 @@
 
 **Neptunia: Sisters VS Sisters** · Windows x64 · Steam build 11797782 · by Frenodin
 
-[**Download for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) · [First flight](#first-flight) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
+[**Download for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [First flight](#first-flight) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
 
 Take off with your favorite party and explore familiar dungeons from above. SVS Fix brings HDD transformations and party flight to exploration. It also lets you tune the camera, character physics, shadows and reflections while you play.
 
-**Download status** · Setup 1.0.1 is available while we investigate flight issues in 1.0.2. It includes plug-in 1.0.0 and loader repair.
+**[SVS Fix 1.0.2 · Revised build](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.2)** · Your party keeps its altitude when you close the main menu. You can climb over raised platforms without landing. Switch off HDD in flight to descend smoothly and return to human form on touchdown.
+
+> **Already installed the earlier 1.0.2?** Download the new installer and choose **Repair / update**. Setup recognizes the earlier build and keeps your settings.
 
 ### Screenshots
 
@@ -17,7 +19,7 @@ Take off with your favorite party and explore familiar dungeons from above. SVS 
 
 ### First flight
 
-1. **Close the game.** Download the `Setup-x64.exe` installer under [Releases → Assets](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1). The source archives contain the files from this page.
+1. **Close the game.** Download the `Setup-x64.exe` installer under [Releases → Assets](https://github.com/Frenodin/neptunia-svs-fix/releases/latest). The source archives contain the files from this page.
 2. **Select the game folder.** In your Steam Library, right-click the game and choose **Manage → Browse local files**. Select the folder containing `neptunia-sisters-vs-sisters.exe` in Setup. Choose **Install** or **Repair / update**.
 3. **Launch through Steam.** On a clean installation, BepInEx prepares its libraries on the first launch. Load a field map and press **F11 → Field HDD**. Enable HDD for the leader and each companion you want in the air.
 4. **Close the menu and hold Page Up.** Try a short climb over open ground, then move forward and hold Shift. Release Shift to cruise. Hold Left Ctrl to land.
@@ -60,16 +62,18 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 
 ## Русское описание
 
-[**Скачать для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) · [Скриншоты](#screenshots) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
+[**Скачать для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [Скриншоты](#screenshots) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
 
 **SVS Fix** добавляет в Neptunia: Sisters VS Sisters превращение в HDD и полёт всем отрядом вне боя. В меню **F11** можно менять графику, настраивать камеру и физику персонажей и сразу видеть результат. Меню поддерживает русский и английский языки, изменение масштаба и автоматическое сохранение настроек.
 
-**Доступная версия** · На время проверки проблем с полётом в 1.0.2 доступен установщик 1.0.1. Он содержит плагин 1.0.0 и функцию восстановления загрузчика.
+**[SVS Fix 1.0.2 · Исправленная сборка](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.2)** · После закрытия главного меню отряд сохраняет высоту. Над лестницами и площадками можно продолжать подъём без посадки. При отключении HDD в воздухе персонаж плавно снижается и меняет форму после касания земли.
+
+> **Уже устанавливали первую сборку 1.0.2?** Скачайте новый установщик и нажмите **Обновить / восстановить**. Программа распознает прежнюю сборку и сохранит настройки.
 
 ### Первый полёт
 
-1. **Закройте игру.** На [странице релиза](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) раскройте **Assets** и скачайте установщик с окончанием `Setup-x64.exe`. В архивах Source code лежат материалы этой страницы.
-2. **Укажите папку игры.** В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. Укажите в установщике папку с `neptunia-sisters-vs-sisters.exe`. Нажмите **Установить** или **Восстановить**.
+1. **Закройте игру.** На [странице релиза](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) раскройте **Assets** и скачайте установщик с окончанием `Setup-x64.exe`. В архивах Source code лежат материалы этой страницы.
+2. **Укажите папку игры.** В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. Укажите в установщике папку с `neptunia-sisters-vs-sisters.exe`. Нажмите **Установить** или **Обновить / восстановить**.
 3. **Запустите игру через Steam.** Первый запуск может занять больше времени, пока BepInEx готовит библиотеки. Войдите в локацию и откройте **F11 → HDD вне боя**. Включите HDD для лидера и каждой спутницы, которая должна лететь вместе с вами.
 4. **Закройте меню и удерживайте Page Up.** Наберите высоту на открытом участке. Начните движение и зажмите Shift для рывка. Отпустите Shift, чтобы вернуться к обычной скорости. Для посадки удерживайте левый Ctrl.
 
