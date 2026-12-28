@@ -1,73 +1,117 @@
 # SVS Fix
 
-**Neptunia: Sisters VS Sisters · Windows x64 · Steam build 11797782**
+**Neptunia: Sisters VS Sisters** · Windows x64 · Steam build 11797782 · by Frenodin
 
-[Download the Windows installer](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [Русское описание](#русское-описание)
+[**Download for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [First flight](#first-flight) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
 
-Fly over a dungeon with your party in HDD form, switch to an orbit camera to inspect a costume, or tune reflections while standing on the very floor you want to change. SVS Fix puts these controls in an English or Russian **F11** menu and saves your choices automatically.
+![Nepgear leads her HDD party over Geo Frontier Hill](media/party.gif)
 
-### What you can do
+Take off with your favorite party and explore familiar dungeons from above. SVS Fix brings HDD transformations and party flight to exploration. It also lets you tune the camera, character physics, shadows and reflections while you play.
 
-| Feature | In game |
+### First flight
+
+1. **Close the game.** Download the `Setup-x64.exe` installer under [Releases → Assets](https://github.com/Frenodin/neptunia-svs-fix/releases/latest). The source archives contain the files from this page.
+2. **Select the game folder.** In your Steam Library, right-click the game and choose **Manage → Browse local files**. Select the folder containing `neptunia-sisters-vs-sisters.exe` in Setup. Choose **Install** or **Repair / update**.
+3. **Launch through Steam.** On a clean installation, BepInEx prepares its libraries on the first launch. Load a field map and press **F11 → Field HDD**. Enable HDD for the leader and each companion you want in the air.
+4. **Close the menu and hold Page Up.** Try a short climb over open ground, then move forward and hold Shift. Release Shift to cruise. Hold Left Ctrl to land.
+
+| Action | Keyboard | Controller defaults |
+|---|---|---|
+| Choose each character’s form | F11 → Field HDD | LB + RB or L1 + R1 toggles the leader |
+| Take off and climb | Page Up | RT / R2 when available |
+| Descend and land | Left Ctrl or Page Down | LT / L2 |
+| Boost while moving | Hold Shift | Hold the left stick button (L3) |
+| Toggle the orbit camera | F5 | L3 + R3 |
+
+**Check F11 → Flight** if your controller uses a different layout. The mod looks for a free climb button when the game already uses the right trigger. The menu saves your changes automatically. You can switch languages and change the menu scale at the top.
+
+| Noire in Planeptune | Vert on Floating Island |
 |---|---|
-| HDD exploration & flight | Choose a field form for each goddess and candidate. See the leader’s full transformation once per map visit, with optional sound and voice. HDD companions take off and land with the leader. Adjust flight speed and altitude, or hold boost for a forward dash, sustained flight pose and speed effect. |
-| Field encounters | As HDD Uni, aim at a visible enemy and fire to start a battle. The rifle’s encounter range is adjustable. |
-| Hair & costume physics | Adjust secondary chest motion for supported regular outfits and the HDD forms of Neptune, Noire and Vert. Tune the gap between hair and clothing. Supported HDD hair can run on the CPU or through Direct3D 11 compute. |
-| Graphics & draw distance | Adjust shadow resolution, distance, cascades and softness. Choose FXAA, SMAA or supported multisampling, tune object draw distance and LOD detail, and switch between graphics presets. |
-| Reflections & HDD armor | Adjust floor reflection strength, resolution and blur. Select original or enhanced HDD armor materials for supported characters. Floor projection has its own GPU switch. On NVIDIA, a separate CUDA switch computes the highlight map for enhanced HDD materials. |
-| Camera & controller | Inspect your character with a distance- and height-adjustable orbit camera. Choose Xbox, DualShock or DualSense button prompts, swap controller bindings and set a field transformation shortcut. |
-| Frame pacing & diagnostics | The configuration file includes frame-rate and VSync controls. F9 starts or stops a frame-time capture for comparing the same route with different settings. |
+| ![Noire flies past the buildings in Planeptune](media/planeptune.gif) | ![Vert flies above the glowing ruins on Floating Island](media/island.gif) |
 
-### Using Planeptune Studio?
+### Explore in HDD
 
-This is the SVS Fix for **Neptunia: Sisters VS Sisters** by **Frenodin**. [Download Setup 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.1/SVS-Fix-1.0.1-Setup-x64.exe). It includes BepInEx Unity IL2CPP. The in-game plug-in still reports 1.0.0.
+- **Build a flight team.** Choose field forms independently for Neptune, Noire, Blanc, Vert, Nepgear, Uni, Rom and Ram. Companions in HDD follow the leader into the air and back down. Adjust speed and maximum altitude in Flight.
+- **See the transformation.** The leader can play the full sequence once per map visit. Animation and voice with sound effects have separate switches. Listen for the thrusters on takeoff and the quieter loop while hovering.
+- **Start a battle from a distance.** Lead with Uni in HDD, face a visible enemy and fire. Adjust the rifle’s encounter range in Field HDD.
+- **Inspect a costume.** Switch to the orbit camera, adjust distance and height, then try changing the clearance between hair and clothing. Secondary chest motion is adjustable for supported outfits and for Neptune, Noire and Vert in HDD.
+- **Set up a controller.** Choose Xbox, DualShock or DualSense button icons, swap mappings and set your own transformation shortcut.
 
-If Setup 1.0.0 reported an incomplete loader, close the game and run Setup 1.0.1. It can restore missing files when the remaining loader components match. If it reports a conflict, keep a backup and use the original loader's installer to repair or remove it. Do not delete the whole BepInEx folder. Return to Studio Setup and click **Check again**.
+<details>
+<summary>Watch Vert turn and stop in HDD · Физика волос Верт при повороте и остановке</summary>
 
-### Install and try your first flight
+![Vert’s ponytail follows the turn and settles as she stops](media/hair.gif)
 
-1. Close the game and run **SVS-Fix-1.0.1-Setup-x64.exe** from the release. Select the folder containing `neptunia-sisters-vs-sisters.exe`. The installer includes the loader for a clean game. For an existing standalone installation, click **Repair / update**.
-2. Launch the game normally. The first launch on a clean installation can take longer while BepInEx prepares its libraries. Load a field map, press **F11**, open **Field HDD** and select HDD for the leader. Select HDD for the companions you want to fly with.
-3. Close the menu. Use **Page Up** to climb, **Left Ctrl** or **Page Down** to descend, and hold **Shift** or **L3** while moving to boost. Hold descend to land. The **Flight** page shows the current controller bindings.
+</details>
 
-**CUDA is optional and off by default.** To try it on an NVIDIA card, enable field reflections, choose enhanced HDD armor for a supported character, then open **F11 → Reflections → CUDA for HDD Highlights**. Turning it off restores CPU calculation. AMD and Intel systems use the CPU path for this effect. GPU floor projection and supported GPU hair physics use Direct3D independently.
+### Tune the image
 
-**Compatibility.** Version 1.0.0 was tested on the original English Steam game and the Japanese-to-Russian fan translation. The mod picks initial menu and Russian caption settings from the installed game data. Existing preferences take priority. On a GeForce RTX 4070 SUPER, both editions completed the CUDA off → on → off check in the field.
+| Floor reflections off | Floor reflections on |
+|---|---|
+| [![Tile floor without the reflection pass](media/tiles-off.jpg)](media/tiles-off.jpg) | [![Party and shelves reflected on the same tiles](media/tiles-on.jpg)](media/tiles-on.jpg) |
 
-**Maintenance.** Run the same EXE to update or uninstall. It preserves game saves and user settings, and keeps a shared loader when other plug-ins need it. Configuration is in `BepInEx/config/local.svsfix.cfg`. For troubleshooting, use `BepInEx/LogOutput.log`. Third-party notices are available inside Setup.
+The two screenshots use the same camera angle. Look under the party and along the shelves. Try **F11 → Reflections** on a glossy floor and adjust strength, resolution and blur separately. Matte surfaces can stay matte.
+
+[![English F11 menu showing floor and HDD armor settings](media/f11-en.jpg)](media/f11-en.jpg)
+
+- **Graphics** includes shadow resolution, distance, cascades and softness, draw distance, LOD detail, graphics presets, FXAA, SMAA and supported multisampling.
+- **GPU options** work independently. Floor projection and supported HDD hair simulation can use Direct3D 11. The optional **CUDA for HDD Highlights** switch is off by default. It calculates the highlight map for enhanced HDD armor on NVIDIA cards. Enable field reflections and enhanced materials on a supported character to try it. AMD and Intel systems use the CPU for this calculation.
+- **Performance** can be compared on the same route. Press **F9** to start a frame-time recording and **F9** again to stop. Frame-rate and VSync settings are in `BepInEx/config/local.svsfix.cfg`.
+
+### Installation help
+
+**Setup 1.0.1 and Planeptune Studio.** [Setup 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) includes BepInEx Unity IL2CPP. The plug-in in that installer reports 1.0.0 because the update repaired the installer. Missing loader files can be restored when the remaining files match. If Setup reports a conflict, back up your mods and repair or remove the other loader with its own installer. Keep the BepInEx folder intact. Return to Studio Setup and click **Check again**.
+
+**Languages and removal.** The original English Steam game and the Japanese-to-Russian fan translation were tested with the 1.0.0 plug-in. Existing language preferences take priority. Run the same installer to update or uninstall. It keeps saves, settings and a shared loader needed by other plug-ins. Third-party notices are available in Setup.
+
+**Found a bug?** [Open an issue](https://github.com/Frenodin/neptunia-svs-fix/issues) with the map, party leader, input device, steps and a short clip if possible. Check `BepInEx/LogOutput.log` for relevant messages and remove personal paths before sharing.
+
+---
 
 ## Русское описание
 
-[Скачать установщик Windows](https://github.com/Frenodin/neptunia-svs-fix/releases/latest)
+[**Скачать для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
 
-SVS Fix добавляет в **Neptunia: Sisters VS Sisters** полёт отряда в HDD вне боя. В одной локации можно взлететь вместе со спутницами, рассмотреть героиню обзорной камерой и сразу увидеть, как выбранные настройки меняют волосы, броню и отражения. Меню открывается по **F11**, поддерживает русский и английский языки, изменение масштаба и автосохранение настроек.
+**SVS Fix** добавляет в Neptunia: Sisters VS Sisters превращение в HDD и полёт всем отрядом вне боя. В меню **F11** можно менять графику, настраивать камеру и физику персонажей и сразу видеть результат. Меню поддерживает русский и английский языки, изменение масштаба и автоматическое сохранение настроек.
 
-### Возможности
+### Первый полёт
 
-| Раздел | Что меняется в игре |
-|---|---|
-| HDD вне боя и полёт | Выбирайте форму каждой богини и кандидатки на карте. Полное превращение лидера со звуком и голосом можно увидеть один раз за посещение локации. Спутницы в HDD взлетают и садятся вместе с лидером. Скорость и предельная высота регулируются. При ускорении героиня делает рывок вперёд и удерживает полётную позу с эффектом скорости. |
-| Начало боя | Юни в HDD может начать бой выстрелом по видимому противнику в прицеле. Дальность задаётся в меню. |
-| Волосы и костюмы | Настраивайте физику груди для поддерживаемых обычных костюмов и HDD-форм Нептун, Ноар и Верт. Можно изменить зазор между прядями и одеждой, а для поддерживаемых HDD-причёсок выбрать расчёт на CPU или через Direct3D 11 на GPU. |
-| Графика и дальность | Настраивайте разрешение, дальность, каскады и мягкость теней. Выбирайте FXAA, SMAA или доступное мультисэмплирование, меняйте дальность объектов и детализацию LOD, применяйте наборы настроек графики. |
-| Отражения и броня HDD | Регулируйте силу, разрешение и размытие отражений пола. У поддерживаемых героинь можно выбрать исходные или улучшенные материалы HDD-брони. Проекция пола на GPU и расчёт карты бликов брони через NVIDIA CUDA включаются отдельно. |
-| Камера и геймпад | Обзорная камера позволяет менять расстояние и высоту точки обзора. Доступны значки Xbox, DualShock и DualSense, обмен назначениями кнопок и своя комбинация для смены формы на карте. |
-| Частота кадров и диагностика | В конфигурации доступны лимит кадров/с и VSync. Клавиша F9 начинает и завершает запись времени кадра для сравнения двух проходов по одному маршруту. |
+1. **Закройте игру.** На [странице релиза](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) раскройте **Assets** и скачайте установщик с окончанием `Setup-x64.exe`. В архивах Source code лежат материалы этой страницы.
+2. **Укажите папку игры.** В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. Укажите в установщике папку с `neptunia-sisters-vs-sisters.exe`. Нажмите **Установить** или **Восстановить**.
+3. **Запустите игру через Steam.** Первый запуск может занять больше времени, пока BepInEx готовит библиотеки. Войдите в локацию и откройте **F11 → HDD вне боя**. Включите HDD для лидера и каждой спутницы, которая должна лететь вместе с вами.
+4. **Закройте меню и удерживайте Page Up.** Наберите высоту на открытом участке. Начните движение и зажмите Shift для рывка. Отпустите Shift, чтобы вернуться к обычной скорости. Для посадки удерживайте левый Ctrl.
 
-### Для пользователей Planeptune Studio
+| Действие | Клавиатура | Геймпад по умолчанию |
+|---|---|---|
+| Выбор формы | F11 → HDD вне боя | LB + RB или L1 + R1 меняет форму лидера |
+| Взлёт и набор высоты | Page Up | RT / R2, если свободна |
+| Снижение и посадка | Левый Ctrl или Page Down | LT / L2 |
+| Ускорение в движении | Удерживайте Shift | Удерживайте нажатым левый стик (L3) |
+| Обзорная камера | F5 | L3 + R3 |
 
-Это SVS Fix от **Frenodin** для **Neptunia: Sisters VS Sisters**. [Скачать установщик 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.1/SVS-Fix-1.0.1-Setup-x64.exe). BepInEx Unity IL2CPP уже в комплекте. Версия игрового плагина остаётся 1.0.0.
+Если игра уже использует правый триггер, мод подберёт свободную кнопку для взлёта. Текущие назначения, скорость и предел высоты смотрите в **F11 → Полёт**.
 
-Если раньше появлялась ошибка неполного загрузчика, закройте игру и запустите установщик 1.0.1. Он восстановит недостающие файлы при совпадении остальных компонентов. При конфликте сохраните копию модов и восстановите или удалите сторонний загрузчик его установщиком. Не удаляйте папку BepInEx целиком. В установщике Studio нажмите **Проверить**.
+### Что попробовать на карте
 
-### Установка и первый полёт
+- **Соберите отряд.** Форма выбирается отдельно для Нептун, Ноар, Блан, Верт, Непгир, Юни, Ром и Рам. Спутницы в HDD взлетают и садятся вместе с лидером. [Посмотрите полёт над лесом](media/party.gif), [улицами Планептуна](media/planeptune.gif) и [парящим островом](media/island.gif).
+- **Включите полное превращение.** Лидер может показать его один раз за посещение карты. Анимация и звук с голосом настраиваются отдельно. При взлёте слышен запуск двигателей, при зависании звук становится тише.
+- **Начните бой выстрелом.** Поставьте Юни в HDD во главе отряда, наведитесь на видимого противника и выстрелите. Дальность начала боя меняется в разделе «HDD вне боя».
+- **Рассмотрите костюм.** В обзорной камере меняйте расстояние и высоту. [Посмотрите, как движутся волосы Верт при повороте и остановке](media/hair.gif). В настройках физики можно задать зазор между волосами и одеждой, а также настроить физику груди для поддерживаемых костюмов и HDD-форм Нептун, Ноар и Верт.
+- **Подберите управление.** Доступны значки Xbox, DualShock и DualSense, переназначение кнопок и выбор комбинации для превращения.
 
-1. Закройте игру и запустите **SVS-Fix-1.0.1-Setup-x64.exe** со страницы релиза. Выберите папку с `neptunia-sisters-vs-sisters.exe`. Для чистой игры загрузчик входит в комплект. Если SVS Fix уже установлен отдельным установщиком, появится кнопка **Восстановить**.
-2. Запустите игру. На чистой копии первый запуск может занять больше времени из-за подготовки библиотек BepInEx. Загрузите локацию, откройте **F11 → HDD вне боя** и выберите HDD для лидера и спутниц, которые должны лететь вместе с ним.
-3. Закройте меню. **Page Up** поднимает отряд, **левый Ctrl** или **Page Down** снижают его. Для ускорения удерживайте **Shift** или **L3** во время движения. Для посадки удерживайте снижение до земли. Текущие кнопки геймпада показаны в разделе **Полёт**.
+### Графика и производительность
 
-**CUDA по умолчанию выключена.** Чтобы увидеть её в действии на NVIDIA, включите отражения на карте, выберите улучшенную HDD-броню поддерживаемой героини и откройте **F11 → Отражения → CUDA для бликов HDD**. После выключения расчёт возвращается на процессор. На AMD и Intel для этой задачи используется CPU. Проекция пола и поддерживаемая физика волос на GPU работают через Direct3D независимо от CUDA.
+[![Русское меню F11 с настройками отражений и материалов брони](media/f11-ru.jpg)](media/f11-ru.jpg)
 
-**Совместимость.** Версия 1.0.0 проверена на исходной английской игре и Steam-копии с фанатским переводом с японского на русский. При первом запуске мод подбирает язык меню и состояние русских субтитров по ресурсам игры. Ранее сохранённые настройки имеют приоритет. На GeForce RTX 4070 SUPER в обеих версиях проверено переключение CUDA в локации по циклу «выкл. → вкл. → выкл.».
+- **Отражения.** Сравните одну и ту же плитку [без отражений](media/tiles-off.jpg) и [с отражениями](media/tiles-on.jpg). Посмотрите на пол под отрядом и вдоль стеллажей. Силу, разрешение и размытие можно менять отдельно. Матовые поверхности при этом могут оставаться матовыми.
+- **Графика.** Настройте разрешение, дальность, каскады и мягкость теней, дальность прорисовки и детализацию объектов. Доступны готовые профили, FXAA, SMAA и поддерживаемые режимы мультисэмплинга.
+- **Видеокарта.** Проекция отражений пола и физика поддерживаемых HDD-причёсок используют Direct3D 11 и включаются отдельно. На NVIDIA можно задействовать CUDA для расчёта карты бликов улучшенной HDD-брони. Эта опция по умолчанию выключена. Для проверки включите отражения на карте и улучшенные материалы у поддерживаемой героини. На AMD и Intel карту бликов рассчитывает процессор.
+- **Время кадра.** Нажмите **F9** в начале маршрута и ещё раз в конце. Повторите маршрут с другими настройками для сравнения. Лимит кадров и VSync задаются в `BepInEx/config/local.svsfix.cfg`.
 
-**Обновление и удаление.** Снова запустите тот же EXE. Установщик сохраняет настройки, игровые сохранения и загрузчик, если он нужен другим плагинам. Конфигурация находится в `BepInEx/config/local.svsfix.cfg`, журнал запуска — в `BepInEx/LogOutput.log`. Лицензии сторонних компонентов доступны в окне установщика.
+### Установка и помощь
+
+**Загрузчик и Planeptune Studio.** [Установщик 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) включает BepInEx Unity IL2CPP. В журнале игры указана версия плагина 1.0.0, поскольку в этом обновлении изменился только установщик. Он восстанавливает недостающие файлы загрузчика, если остальные компоненты совпадают. При конфликте сохраните копию модов и восстановите или удалите сторонний загрузчик его установщиком. Не удаляйте папку BepInEx целиком. Вернитесь в установщик Studio и нажмите **Проверить**.
+
+**Совместимость и удаление.** Плагин 1.0.0 проверен на оригинальной английской Steam-версии и на русском переводе с японского. Сохранённые настройки языка имеют приоритет. Для обновления или удаления снова запустите установщик. Ваши настройки и сохранения останутся на месте. Общий загрузчик также останется, если нужен другим плагинам. Сведения о сторонних компонентах доступны в окне установки.
+
+**Нашли ошибку?** [Создайте обращение](https://github.com/Frenodin/neptunia-svs-fix/issues). Укажите карту, лидера отряда, устройство ввода и порядок действий. По возможности добавьте короткое видео и нужные строки из `BepInEx/LogOutput.log`. Перед отправкой уберите из журнала личные пути.
