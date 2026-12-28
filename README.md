@@ -6,6 +6,15 @@
 
 Take off with your favorite party and explore familiar dungeons from above. SVS Fix brings HDD transformations and party flight to exploration. It also lets you tune the camera, character physics, shadows and reflections while you play.
 
+**[New in 1.0.2](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.2)** · Keep climbing over raised platforms without landing. Leaving HDD in midair now triggers the falling animation. Wings and shoulder gear stay in place, and the boost effect is 60% less intense.
+
+### Screenshots
+
+| [![Vert · Planeptune](screenshots/vert-planeptune.png)](screenshots/vert-planeptune.png)<br>**Vert · Planeptune**<br>Верт в Планептуне | [![Noire · Floating Island](screenshots/noire-floating-island.png)](screenshots/noire-floating-island.png)<br>**Noire · Floating Island**<br>Ноар на Парящем острове |
+|:---:|:---:|
+| [![Neptune · Lakeshore](screenshots/neptune-lakeshore.png)](screenshots/neptune-lakeshore.png)<br>**Neptune · Lakeshore**<br>Нептун у озера | [![Uni · Gamindustri Graveyard](screenshots/uni-gamindustri-graveyard.png)](screenshots/uni-gamindustri-graveyard.png)<br>**Uni · Gamindustri Graveyard**<br>Юни на Кладбище Гейминдустрии |
+| [![Blanc · Crystal Cavern](screenshots/blanc-crystal-cavern.png)](screenshots/blanc-crystal-cavern.png)<br>**Blanc · Crystal Cavern**<br>Блан в пещере с кристаллами | [![Ram · Laboratory](screenshots/ram-laboratory.png)](screenshots/ram-laboratory.png)<br>**Ram · Laboratory**<br>Рам в лаборатории |
+
 ### First flight
 
 1. **Close the game.** Download the `Setup-x64.exe` installer under [Releases → Assets](https://github.com/Frenodin/neptunia-svs-fix/releases/latest). The source archives contain the files from this page.
@@ -41,7 +50,7 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 
 ### Installation help
 
-**Setup 1.0.1 and Planeptune Studio.** [Setup 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) includes BepInEx Unity IL2CPP. The plug-in in that installer reports 1.0.0 because the update repaired the installer. Missing loader files can be restored when the remaining files match. If Setup reports a conflict, back up your mods and repair or remove the other loader with its own installer. Keep the BepInEx folder intact. Return to Studio Setup and click **Check again**.
+**Setup and Planeptune Studio.** The installer includes BepInEx Unity IL2CPP and the loader repair introduced in 1.0.1. Missing loader files can be restored when the remaining files match. If Setup reports a conflict, back up your mods and repair or remove the other loader with its own installer. Keep the BepInEx folder intact. Return to Studio Setup and click **Check again**.
 
 **Languages and removal.** The original English Steam game and the Japanese-to-Russian fan translation were tested with the 1.0.0 plug-in. Existing language preferences take priority. Run the same installer to update or uninstall. It keeps saves, settings and a shared loader needed by other plug-ins. Third-party notices are available in Setup.
 
@@ -51,9 +60,11 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 
 ## Русское описание
 
-[**Скачать для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
+[**Скачать для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [Скриншоты](#screenshots) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
 
 **SVS Fix** добавляет в Neptunia: Sisters VS Sisters превращение в HDD и полёт всем отрядом вне боя. В меню **F11** можно менять графику, настраивать камеру и физику персонажей и сразу видеть результат. Меню поддерживает русский и английский языки, изменение масштаба и автоматическое сохранение настроек.
+
+**[Что изменилось в 1.0.2](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.2)** · Над высокой площадкой можно продолжить подъём без посадки. При отключении HDD в воздухе сразу включается анимация падения. Крылья и плечевые детали остаются на месте, а интенсивность размытия при ускорении снижена на 60%.
 
 ### Первый полёт
 
@@ -89,7 +100,7 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 
 ### Установка и помощь
 
-**Загрузчик и Planeptune Studio.** [Установщик 1.0.1](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.1) включает BepInEx Unity IL2CPP. В журнале игры указана версия плагина 1.0.0, поскольку в этом обновлении изменился только установщик. Он восстанавливает недостающие файлы загрузчика, если остальные компоненты совпадают. При конфликте сохраните копию модов и восстановите или удалите сторонний загрузчик его установщиком. Не удаляйте папку BepInEx целиком. Вернитесь в установщик Studio и нажмите **Проверить**.
+**Загрузчик и Planeptune Studio.** Установщик включает BepInEx Unity IL2CPP и сохраняет функцию восстановления загрузчика из версии 1.0.1. Он восстанавливает недостающие файлы загрузчика, если остальные компоненты совпадают. При конфликте сохраните копию модов и восстановите или удалите сторонний загрузчик его установщиком. Не удаляйте папку BepInEx целиком. Вернитесь в установщик Studio и нажмите **Проверить**.
 
 **Совместимость и удаление.** Плагин 1.0.0 проверен на оригинальной английской Steam-версии и на русском переводе с японского. Сохранённые настройки языка имеют приоритет. Для обновления или удаления снова запустите установщик. Ваши настройки и сохранения останутся на месте. Общий загрузчик также останется, если нужен другим плагинам. Сведения о сторонних компонентах доступны в окне установки.
 
