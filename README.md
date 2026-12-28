@@ -4,8 +4,6 @@
 
 [**Download for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/latest) · [First flight](#first-flight) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
 
-![Nepgear leads her HDD party over Geo Frontier Hill](media/party.gif)
-
 Take off with your favorite party and explore familiar dungeons from above. SVS Fix brings HDD transformations and party flight to exploration. It also lets you tune the camera, character physics, shadows and reflections while you play.
 
 ### First flight
@@ -25,10 +23,6 @@ Take off with your favorite party and explore familiar dungeons from above. SVS 
 
 **Check F11 → Flight** if your controller uses a different layout. The mod looks for a free climb button when the game already uses the right trigger. The menu saves your changes automatically. You can switch languages and change the menu scale at the top.
 
-| Noire in Planeptune | Vert on Floating Island |
-|---|---|
-| ![Noire flies past the buildings in Planeptune](media/planeptune.gif) | ![Vert flies above the glowing ruins on Floating Island](media/island.gif) |
-
 ### Explore in HDD
 
 - **Build a flight team.** Choose field forms independently for Neptune, Noire, Blanc, Vert, Nepgear, Uni, Rom and Ram. Companions in HDD follow the leader into the air and back down. Adjust speed and maximum altitude in Flight.
@@ -37,22 +31,9 @@ Take off with your favorite party and explore familiar dungeons from above. SVS 
 - **Inspect a costume.** Switch to the orbit camera, adjust distance and height, then try changing the clearance between hair and clothing. Secondary chest motion is adjustable for supported outfits and for Neptune, Noire and Vert in HDD.
 - **Set up a controller.** Choose Xbox, DualShock or DualSense button icons, swap mappings and set your own transformation shortcut.
 
-<details>
-<summary>Watch Vert turn and stop in HDD · Физика волос Верт при повороте и остановке</summary>
-
-![Vert’s ponytail follows the turn and settles as she stops](media/hair.gif)
-
-</details>
-
 ### Tune the image
 
-| Floor reflections off | Floor reflections on |
-|---|---|
-| [![Tile floor without the reflection pass](media/tiles-off.jpg)](media/tiles-off.jpg) | [![Party and shelves reflected on the same tiles](media/tiles-on.jpg)](media/tiles-on.jpg) |
-
-The two screenshots use the same camera angle. Look under the party and along the shelves. Try **F11 → Reflections** on a glossy floor and adjust strength, resolution and blur separately. Matte surfaces can stay matte.
-
-[![English F11 menu showing floor and HDD armor settings](media/f11-en.jpg)](media/f11-en.jpg)
+Try **F11 → Reflections** on a glossy floor and adjust strength, resolution and blur separately. Matte surfaces can stay matte.
 
 - **Graphics** includes shadow resolution, distance, cascades and softness, draw distance, LOD detail, graphics presets, FXAA, SMAA and supported multisampling.
 - **GPU options** work independently. Floor projection and supported HDD hair simulation can use Direct3D 11. The optional **CUDA for HDD Highlights** switch is off by default. It calculates the highlight map for enhanced HDD armor on NVIDIA cards. Enable field reflections and enhanced materials on a supported character to try it. AMD and Intel systems use the CPU for this calculation.
@@ -93,17 +74,15 @@ The two screenshots use the same camera angle. Look under the party and along th
 
 ### Что попробовать на карте
 
-- **Соберите отряд.** Форма выбирается отдельно для Нептун, Ноар, Блан, Верт, Непгир, Юни, Ром и Рам. Спутницы в HDD взлетают и садятся вместе с лидером. [Посмотрите полёт над лесом](media/party.gif), [улицами Планептуна](media/planeptune.gif) и [парящим островом](media/island.gif).
+- **Соберите отряд.** Форма выбирается отдельно для Нептун, Ноар, Блан, Верт, Непгир, Юни, Ром и Рам. Спутницы в HDD взлетают и садятся вместе с лидером.
 - **Включите полное превращение.** Лидер может показать его один раз за посещение карты. Анимация и звук с голосом настраиваются отдельно. При взлёте слышен запуск двигателей, при зависании звук становится тише.
 - **Начните бой выстрелом.** Поставьте Юни в HDD во главе отряда, наведитесь на видимого противника и выстрелите. Дальность начала боя меняется в разделе «HDD вне боя».
-- **Рассмотрите костюм.** В обзорной камере меняйте расстояние и высоту. [Посмотрите, как движутся волосы Верт при повороте и остановке](media/hair.gif). В настройках физики можно задать зазор между волосами и одеждой, а также настроить физику груди для поддерживаемых костюмов и HDD-форм Нептун, Ноар и Верт.
+- **Рассмотрите костюм.** В обзорной камере меняйте расстояние и высоту. В настройках физики можно задать зазор между волосами и одеждой, а также настроить физику груди для поддерживаемых костюмов и HDD-форм Нептун, Ноар и Верт.
 - **Подберите управление.** Доступны значки Xbox, DualShock и DualSense, переназначение кнопок и выбор комбинации для превращения.
 
 ### Графика и производительность
 
-[![Русское меню F11 с настройками отражений и материалов брони](media/f11-ru.jpg)](media/f11-ru.jpg)
-
-- **Отражения.** Сравните одну и ту же плитку [без отражений](media/tiles-off.jpg) и [с отражениями](media/tiles-on.jpg). Посмотрите на пол под отрядом и вдоль стеллажей. Силу, разрешение и размытие можно менять отдельно. Матовые поверхности при этом могут оставаться матовыми.
+- **Отражения.** Силу, разрешение и размытие можно менять отдельно. Матовые поверхности при этом могут оставаться матовыми.
 - **Графика.** Настройте разрешение, дальность, каскады и мягкость теней, дальность прорисовки и детализацию объектов. Доступны готовые профили, FXAA, SMAA и поддерживаемые режимы мультисэмплинга.
 - **Видеокарта.** Проекция отражений пола и физика поддерживаемых HDD-причёсок используют Direct3D 11 и включаются отдельно. На NVIDIA можно задействовать CUDA для расчёта карты бликов улучшенной HDD-брони. Эта опция по умолчанию выключена. Для проверки включите отражения на карте и улучшенные материалы у поддерживаемой героини. На AMD и Intel карту бликов рассчитывает процессор.
 - **Время кадра.** Нажмите **F9** в начале маршрута и ещё раз в конце. Повторите маршрут с другими настройками для сравнения. Лимит кадров и VSync задаются в `BepInEx/config/local.svsfix.cfg`.
