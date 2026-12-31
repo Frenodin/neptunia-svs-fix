@@ -2,7 +2,7 @@
 
 **Neptunia: Sisters VS Sisters** · Windows x64 · Steam build 11797782 · by Frenodin
 
-[**Download SVS Fix 1.0.3 for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.3/SVS-Fix-1.0.3-Setup-x64.exe) · [Release notes](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.3) · [First flight](#first-flight) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
+[**Download SVS Fix 1.0.3 for Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.3/SVS-Fix-1.0.3-Setup-x64.exe) · [Release notes](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.3) · [First flight](#first-flight) · [F11 menu](#f11-menu) · [**На русском**](#русское-описание) · [Report a problem](https://github.com/Frenodin/neptunia-svs-fix/issues)
 
 Take off with your favorite party and explore familiar dungeons from above. SVS Fix brings HDD transformations and party flight to exploration. It also lets you tune the camera, character physics, shadows and reflections while you play.
 
@@ -22,6 +22,17 @@ Take off with your favorite party and explore familiar dungeons from above. SVS 
 |:---:|:---:|
 | [![Neptune · Lakeshore](screenshots/neptune-lakeshore.png)](screenshots/neptune-lakeshore.png)<br>**Neptune · Lakeshore**<br>Нептун у озера | [![Uni · Gamindustri Graveyard](screenshots/uni-gamindustri-graveyard.png)](screenshots/uni-gamindustri-graveyard.png)<br>**Uni · Gamindustri Graveyard**<br>Юни на Кладбище Гейминдустрии |
 | [![Blanc · Crystal Cavern](screenshots/blanc-crystal-cavern.png)](screenshots/blanc-crystal-cavern.png)<br>**Blanc · Crystal Cavern**<br>Блан в пещере с кристаллами | [![Ram · Laboratory](screenshots/ram-laboratory.png)](screenshots/ram-laboratory.png)<br>**Ram · Laboratory**<br>Рам в лаборатории |
+
+### F11 menu
+
+Select a screenshot to view it at full resolution (2560 × 1440).
+
+**Field HDD**<br>[![Choose normal or HDD form for each of the eight characters](screenshots/f11/en/hdd.png)](screenshots/f11/en/hdd.png)
+
+| **Flight**<br>[![Flight speed, altitude limit and controls](screenshots/f11/en/flight.png)](screenshots/f11/en/flight.png) | **Graphics**<br>[![Shadow resolution, anti-aliasing and draw distance](screenshots/f11/en/graphics.png)](screenshots/f11/en/graphics.png) |
+|:---:|:---:|
+| **Reflections**<br>[![Floor reflection strength, resolution and blur](screenshots/f11/en/reflections.png)](screenshots/f11/en/reflections.png) | **Costume Physics**<br>[![Costume motion and HDD hair physics](screenshots/f11/en/physics.png)](screenshots/f11/en/physics.png) |
+| **Camera**<br>[![Orbit camera distance, height and shortcuts](screenshots/f11/en/camera.png)](screenshots/f11/en/camera.png) | **Controller**<br>[![Controller icons and button mappings](screenshots/f11/en/controller.png)](screenshots/f11/en/controller.png) |
 
 ### First flight
 
@@ -69,7 +80,7 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 
 ## Русское описание
 
-[**Скачать SVS Fix 1.0.3 для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.3/SVS-Fix-1.0.3-Setup-x64.exe) · [Список изменений](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.3) · [Скриншоты](#screenshots) · [Первый полёт](#первый-полёт) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
+[**Скачать SVS Fix 1.0.3 для Windows**](https://github.com/Frenodin/neptunia-svs-fix/releases/download/v1.0.3/SVS-Fix-1.0.3-Setup-x64.exe) · [Список изменений](https://github.com/Frenodin/neptunia-svs-fix/releases/tag/v1.0.3) · [Скриншоты](#screenshots) · [Первый полёт](#первый-полёт) · [Меню F11](#меню-f11) · [Сообщить об ошибке](https://github.com/Frenodin/neptunia-svs-fix/issues) · [English](#svs-fix)
 
 **SVS Fix** добавляет в Neptunia: Sisters VS Sisters превращение в HDD и полёт всем отрядом вне боя. В меню **F11** можно менять графику, настраивать камеру и физику персонажей и сразу видеть результат. Меню поддерживает русский и английский языки, изменение масштаба и автоматическое сохранение настроек.
 
@@ -82,6 +93,17 @@ Try **F11 → Reflections** on a glossy floor and adjust strength, resolution an
 - **Производительность.** При запуске мод сохраняет настройки один раз. При подгрузке участков проверяет новые объекты без повторного обхода всей карты. Часть расчётов дальности прорисовки, отражений, движения камеры и контакта волос с одеждой перенесли на Rust. Дальность прорисовки и разрешение отражений сохранены.
 
 > **Обновляетесь с 1.0.2?** Закройте игру, запустите установщик 1.0.3 и нажмите **Обновить / восстановить**. Настройки сохранятся. Если используете другие моды BepInEx, сделайте их резервную копию перед обновлением общего загрузчика.
+
+### Меню F11
+
+Нажмите на скриншот, чтобы открыть его в полном разрешении (2560 × 1440).
+
+**HDD вне боя**<br>[![Выбор обычной или HDD-формы для восьми героинь](screenshots/f11/ru/hdd.png)](screenshots/f11/ru/hdd.png)
+
+| **Полёт**<br>[![Скорость, предел высоты и управление полётом](screenshots/f11/ru/flight.png)](screenshots/f11/ru/flight.png) | **Графика**<br>[![Тени, сглаживание и дальность прорисовки](screenshots/f11/ru/graphics.png)](screenshots/f11/ru/graphics.png) |
+|:---:|:---:|
+| **Отражения**<br>[![Сила, разрешение и размытие отражений на полу](screenshots/f11/ru/reflections.png)](screenshots/f11/ru/reflections.png) | **Физика костюмов**<br>[![Настройки физики костюмов и волос в HDD](screenshots/f11/ru/physics.png)](screenshots/f11/ru/physics.png) |
+| **Камера**<br>[![Расстояние, высота и управление обзорной камерой](screenshots/f11/ru/camera.png)](screenshots/f11/ru/camera.png) | **Геймпад**<br>[![Значки геймпада и переназначение кнопок](screenshots/f11/ru/controller.png)](screenshots/f11/ru/controller.png) |
 
 ### Первый полёт
 
